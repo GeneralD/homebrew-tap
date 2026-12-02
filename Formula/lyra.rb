@@ -1,9 +1,9 @@
 class Lyra < Formula
   desc "Desktop lyrics overlay and video wallpaper for macOS"
   homepage "https://github.com/GeneralD/lyra"
-  url "https://github.com/GeneralD/lyra/releases/download/v2.29.21/lyra-2.29.21-macos-arm64.tar.gz"
-  version "2.29.21"
-  sha256 "446bf8fdd561b2e1d84b08fe484d05eed839e933f9355746535c5d51c4b4bdd7"
+  url "https://github.com/GeneralD/lyra/releases/download/v2.29.22/lyra-2.29.22-macos-arm64.tar.gz"
+  version "2.29.22"
+  sha256 "93c03a337cf798f06d726009d972b0acd66658f2e336e81fa8f9c51846f4f0b0"
 
   depends_on :macos
   depends_on "yt-dlp"
