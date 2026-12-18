@@ -1,6 +1,6 @@
 cask "kaleidocraft" do
-  version "0.6.0"
-  sha256 "9b50e7a44d4014cdfa706899a6ee012eb80cf2ec91868c984953c976e7e11bd4"
+  version "0.7.0"
+  sha256 "66cb8531c65af9a106aafd0c83fc3c1717b0719ecd4e82a2c52e8e06a9a8d9ad"
 
   url "https://github.com/GeneralD/kaleidocraft/releases/download/v#{version}/KaleidoCraft-#{version}-macos-arm64.zip"
   name "KaleidoCraft"
